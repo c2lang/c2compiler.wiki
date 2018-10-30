@@ -1,3 +1,5 @@
+This page has been moved to the official documentation: http://c2lang.org/site/language/operators/
+
 Precedence rules in C2 are different from C/C++/Java:
 
 1. `()` `[]` `.` postfix `++` and `--`
