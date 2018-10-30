@@ -25,4 +25,6 @@ Value v3 = { 20, .text = "hello" } // should work
 * c currently allows this as well.
 * TBD: when not to allow mixing designated init operators and undesignated ones?
 
+### Jmp_buf
+Using `jmp_buf a;` in function body causes segfault during analysis. It's fine as a global
 
