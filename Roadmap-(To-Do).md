@@ -17,6 +17,7 @@ C2C:
 * [analyser] add option Not to warn about unused constants
 * [analyser] check `printf()` arguments. Need attribute syntax change to pass 2 arguments
 * [parser] correctly parse argument of `sizeof()`. Can be type or variable
+* [tbd] use custom Lexer to reduce Clang dependency.
 
 Tooling:
 * tab completion on targets in recipe / cmdline args (bash script)
