@@ -6,6 +6,7 @@ C2C:
 * generate IR code for more AST elements (IR backend)
 * style the code using clang-format (style TBD)
 * [bug] C generator doesn't filter duplicate includes when using single-file output
+* [analyser] When assigning function pointers, the function proto is not checked yet
 
 Tooling:
 
