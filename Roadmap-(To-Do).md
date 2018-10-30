@@ -16,6 +16,7 @@ C2C:
 * [analyser] When assigning function pointers, the function proto is not checked yet
 * [analyser] add option Not to warn about unused constants
 * [analyser] check `printf()` arguments. Need attribute syntax change to pass 2 arguments
+* [parser] correctly parse argument of `sizeof()`. Can be type or variable
 
 Tooling:
 * tab completion on targets in recipe / cmdline args (bash script)
