@@ -7,6 +7,7 @@ Language:
 * add `offsetof` (IN PROGRESS). Maybe even `c2.tocontainer()` ?
 * [tbd] generics: under discussion (see Forum)
 * [tbd] `restrict` keyword (http://www.c2lang.org/forum/index.php?topic=91.0)
+* implement max. identifier lengths (https://github.com/c2lang/c2compiler/issues/49)
 
 C2C:
 * [bug] fix parser language constructs that still cause a crash
