@@ -9,7 +9,7 @@ Language:
 * [tbd] `restrict` keyword (http://www.c2lang.org/forum/index.php?topic=91.0)
 * implement max. identifier lengths (https://github.com/c2lang/c2compiler/issues/49)
 * [tbd] assert() like functionality
-* enum: change enum_max/min to MyEnum.max and MyEnum.min (https://www.c2lang.org/forum/index.php?topic=116.0)
+* enum: change enum_max/min to MyEnum.max and MyEnum.min (http://www.c2lang.org/forum/index.php?topic=116.0)
 * [tbd] enum: add attribute to enable automatic MyEnum.tostring() function generation.
 
 C2C:
