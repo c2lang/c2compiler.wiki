@@ -11,6 +11,7 @@ Language:
 * [tbd] assert() like functionality
 * enum: change enum_max/min to MyEnum.max and MyEnum.min (http://www.c2lang.org/forum/index.php?topic=116.0)
 * [tbd] enum: add attribute to enable automatic MyEnum.tostring() function generation.
+* [tbd] add *defer* functionality
 
 C2C:
 * [bug] fix parser language constructs that still cause a crash
