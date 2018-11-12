@@ -12,6 +12,7 @@ Language:
 * enum: change enum_max/min to MyEnum.max and MyEnum.min (http://www.c2lang.org/forum/index.php?topic=116.0)
 * [tbd] enum: add attribute to enable automatic MyEnum.tostring() function generation.
 * [tbd] add *defer* functionality
+* force union initializations to always use designated initializers. Also document
 
 C2C:
 * [bug] fix parser language constructs that still cause a crash
@@ -23,6 +24,7 @@ C2C:
 * [analyser] check `printf()` arguments. Need attribute syntax change to pass 2 arguments
 * [parser] correctly parse argument of `sizeof()`. Can be type or variable
 * [tbd] use custom Lexer to reduce Clang dependency.
+* AST: store value of compile-time constants in AST. TBD where/how
 
 Tooling:
 * tab completion on targets in recipe / cmdline args (bash script)
