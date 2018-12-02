@@ -3,6 +3,7 @@ Overview shortlist of todo items:
 Language:
 
 * introduce `usize` `isize` keywords
+* switch: make all cases break by default (see http://www.c2lang.org/forum/index.php?topic=147.0)
 * better cast syntax `cast<u32>(number)` is just ugly
 * add `offsetof` (IN PROGRESS). Maybe even `c2.tocontainer()` ?
 * [tbd] generics: under discussion (see Forum)
