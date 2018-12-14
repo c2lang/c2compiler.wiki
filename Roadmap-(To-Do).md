@@ -22,9 +22,8 @@ C2C:
 * [analyser] When assigning function pointers, the function proto is not checked yet
 * [analyser] add option Not to warn about unused constants
 * [analyser] check `printf()` arguments. Need attribute syntax change to pass 2 arguments
-* [parser] correctly parse argument of `sizeof()`. Can be type or variable
 * [tbd] use custom Lexer to reduce Clang dependency.
-* AST: store value of compile-time constants in AST. TBD where/how
+* AST: store value of compile-time constants in AST. Optionally over/re-write AST.
 
 Tooling:
 * tab completion on targets in recipe / cmdline args (bash script)
