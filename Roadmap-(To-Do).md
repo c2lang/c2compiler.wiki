@@ -13,6 +13,7 @@ Language:
 * [tbd] enum: add attribute to enable automatic MyEnum.tostring() function generation.
 * [tbd] add *defer* functionality
 * force union initializations to always use designated initializers. Also document
+* [tbd] allow overriding struct init's? (see http://www.c2lang.org/forum/index.php?topic=143.0)
 
 C2C:
 * [bug] fix parser language constructs that still cause a crash
