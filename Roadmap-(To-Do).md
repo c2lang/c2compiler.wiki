@@ -27,6 +27,7 @@ C2C:
 * AST: store value of compile-time constants in AST. Optionally over/re-write AST.
 
 Tooling:
+* implement LSP (Language Server Protocol) for C2
 * tab completion on targets in recipe / cmdline args (bash script)
 * create graphical refactor tool (c2reto) (IN PROGRESS)
 * create c2format - clang-format/astyle for C2.
