@@ -2,7 +2,6 @@ Overview shortlist of todo items:
 
 Language:
 
-* switch: make all cases break by default (see http://www.c2lang.org/forum/index.php?topic=147.0)
 * better cast syntax `cast<u32>(number)` is just ugly
 * [tbd] generics: under discussion (see Forum)
 * [tbd] `restrict` keyword (http://www.c2lang.org/forum/index.php?topic=91.0)
@@ -22,7 +21,6 @@ C2C:
 * [analyser] When assigning function pointers, the function proto is not checked yet
 * [analyser] add option Not to warn about unused constants
 * [analyser] check `printf()` arguments. Need attribute syntax change to pass 2 arguments
-* [tbd] use custom Lexer to reduce Clang dependency.
 * AST: store value of compile-time constants in AST. Optionally over/re-write AST.
 
 Tooling:
